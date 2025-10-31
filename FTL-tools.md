@@ -20,7 +20,7 @@ https://github.com/ktdumper/fs-tools/tree/main/fsr_ll (Emulator method)
 ##### V501T FTL
 https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_v501t.py
 
-##### VSH FTL
+##### V601SH SuperAND FTL
 https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_vsh.py
 
 ##### Fujitsu SoFFS
