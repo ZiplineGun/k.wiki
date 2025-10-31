@@ -10,6 +10,7 @@ https://github.com/usernameak/keitai_fs_tools/tree/master/xsr1
 
 #### Samsung XSR2
 https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_xsr2.py
+
 https://github.com/ktdumper/fs-tools/tree/main/xsr2 (Emulator method)
 
 #### Samsung FSR  (version 1.1.1)
