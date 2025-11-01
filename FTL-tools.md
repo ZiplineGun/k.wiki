@@ -1,7 +1,7 @@
 ## NAND
 #### Samsung SSR
 https://github.com/ktdumper/fs-tools/blob/main/ssr200/convert_ssr200.py
-> <img width="767" height="127" alt="image" src="https://github.com/user-attachments/assets/95bb04d6-1f2f-46a7-b72a-d66135948d70" />
+> <img width="773" height="82" alt="image" src="https://github.com/user-attachments/assets/5f9bce8b-7fc8-4108-9588-d33bea0fdc74" />
 
 #### Samsung SSR (old flavor)
 https://github.com/ktdumper/fs-tools/blob/main/ssr200_old_flavor/convert_old_ssr200.py
@@ -14,8 +14,8 @@ https://github.com/usernameak/keitai_fs_tools/tree/master/xsr1
 https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_xsr2.py
 
 https://github.com/ktdumper/fs-tools/tree/main/xsr2 (Emulator method)
+> <img width="771" height="104" alt="image" src="https://github.com/user-attachments/assets/b7bf6ab4-a940-4692-a441-c2b564532c3c" />
 
-> <img width="769" height="123" alt="image" src="https://github.com/user-attachments/assets/4e4be6d0-188b-429f-aca6-98962217cf4a" />
 
 #### Samsung XSR3
 https://github.com/bkerler/xsr3_reconstruct
@@ -33,12 +33,18 @@ https://github.com/ktdumper/fs-tools/tree/main/fsr_ll (Emulator method)
 
 #### SH/D704i FTL
 https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_sh704i_d904i.py
+> <img width="783" height="143" alt="image" src="https://github.com/user-attachments/assets/cc4b0025-181f-4456-a1c8-54387d437ffa" />
 
-#### Fugue FTL (NAND flavor)
+
+#### Fugue FAT FTL (NAND flavor)
 https://github.com/irdkwia/fugue-tools
+> <img width="774" height="325" alt="image" src="https://github.com/user-attachments/assets/b652d00b-2fec-42f2-9117-1b339bd55b1e" />
 
-#### B4B4 FTL (NAND Flavor)
+
+#### B4B4 FTL (NAND Flavor) (Intel MMM / Sand Creek)
 https://github.com/irdkwia/b4-ftl-extract/
+> <img width="762" height="60" alt="image" src="https://github.com/user-attachments/assets/de03c330-cfab-4a4f-bff9-13e96450c22b" />
+
 
 #### Toshiba FTL
 https://github.com/usernameak/keitai_fs_tools/tree/master/toshiba
