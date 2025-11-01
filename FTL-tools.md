@@ -56,9 +56,12 @@ https://github.com/ZiplineGun/k/blob/main/remap_SO505i.py
 https://github.com/ZiplineGun/k/blob/main/remap_F900i.py (Incomplete script)
 > <img width="762" height="125" alt="image" src="https://github.com/user-attachments/assets/cd071ceb-6e37-49bd-b73a-08aa8ffd02e0" />
 
+#### Qualcomm Partition
+> <img width="766" height="442" alt="image" src="https://github.com/user-attachments/assets/f9ab2cb6-e1b0-4ca0-8380-f2b70d15437f" />
 
 #### Qualcomm EFS2
 https://github.com/Crawlerop/dumpefs2
+> <img width="769" height="300" alt="image" src="https://github.com/user-attachments/assets/f80cb3b6-ac8f-411e-b89c-8120b1feacda" />
 
 #### YAFFS2
 https://github.com/irdkwia/yaffs-tools
