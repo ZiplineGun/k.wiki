@@ -69,30 +69,36 @@ https://github.com/irdkwia/yaffs-tools
 ## NOR
 #### V501T FTL
 https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_v501t.py
+> <img width="772" height="205" alt="image" src="https://github.com/user-attachments/assets/55a5efa8-a8f7-4b86-b8e6-29fbe6619d20" />
 
 #### V601SH SuperAND FTL
 https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_vsh.py
 
 #### Fujitsu SoFFS
 https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_soffs.py
-
-#### SH902i FS
-https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_sh902i.py
-
-#### SH900i FTL
-https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_sh900i.py
+> <img width="773" height="160" alt="image" src="https://github.com/user-attachments/assets/e47db527-b271-4e0e-b839-974e2a72c7f3" />
 
 #### 00F0F0 FTL
 https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_f0.py
+> <img width="763" height="261" alt="image" src="https://github.com/user-attachments/assets/d45df3ae-0eff-47be-9bf9-4721d6811fde" />
+
+#### SH900i FTL
+https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_sh900i.py
+> <img width="801" height="307" alt="image" src="https://github.com/user-attachments/assets/613e4c50-f4d4-4f39-9cfa-39c8198421fd" />
+
+#### SH902i FS
+https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_sh902i.py
 
 #### D505i FTL
 https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_d505i.py
 
 #### FlashFX 3.00 (NOR Flavor)
 https://github.com/irdkwia/flash-ftl
+> <img width="773" height="103" alt="image" src="https://github.com/user-attachments/assets/762bb92f-ad46-457f-a5be-bfb5ed73066b" />
 
 #### C5A3 FTL
 https://github.com/irdkwia/c5a3-assemble
+> <img width="784" height="122" alt="image" src="https://github.com/user-attachments/assets/7abb8ac8-4d7d-443a-a874-69d390473924" />
 
 #### M4 FTL
 https://github.com/ZiplineGun/k/blob/main/assemble_m4.py
