@@ -103,3 +103,12 @@ https://github.com/irdkwia/c5a3-assemble
 
 #### M4 FTL
 https://github.com/ZiplineGun/k/blob/main/assemble_m4.py
+
+## No tool
+#### DATA FTL
+> <img width="777" height="205" alt="image" src="https://github.com/user-attachments/assets/04a3cd30-cce3-43a1-bcdb-4753a3768add" />
+
+#### Sony Ericsson Custom FS
+> <img width="788" height="109" alt="image" src="https://github.com/user-attachments/assets/b0b27493-8383-42d2-945b-5fef32d4f2fb" />
+
+And so on...
