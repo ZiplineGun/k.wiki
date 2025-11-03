@@ -5,6 +5,7 @@ https://github.com/ktdumper/fs-tools/blob/main/ssr200/convert_ssr200.py
 
 #### Samsung SSR (old flavor)
 https://github.com/ktdumper/fs-tools/blob/main/ssr200_old_flavor/convert_old_ssr200.py
+> <img alt="image" src="https://github.com/user-attachments/assets/cc3dbab2-43bc-422e-9d22-99ef7f1bc743" />
 
 #### Samsun Early XSR 
 https://github.com/usernameak/keitai_fs_tools/tree/master/xsr1
@@ -55,6 +56,10 @@ https://github.com/ZiplineGun/k/blob/main/remap_SO505i.py
 #### F900i FTL (maybe M-Systems TrueFFS INFTL)
 https://github.com/ZiplineGun/k/blob/main/remap_F900i.py (Incomplete script)
 > <img alt="image" src="https://github.com/user-attachments/assets/cd071ceb-6e37-49bd-b73a-08aa8ffd02e0" />
+
+#### FlashFX 4.00 (NAND flavor)
+> <img alt="image" src="https://github.com/user-attachments/assets/d3485de5-c40c-48e8-bfd9-f2bfba7a31d1" />
+
 
 #### Qualcomm Partition
 https://github.com/Crawlerop/dumpefs2/blob/main/partsplitter.py
