@@ -11,6 +11,11 @@ https://github.com/ktdumper/fs-tools/blob/main/ssr200_old_flavor/convert_old_ssr
 https://github.com/usernameak/keitai_fs_tools/tree/master/xsr1
 > <img alt="image" src="https://github.com/user-attachments/assets/b5d2e5d0-c5ba-4341-9571-1632f47af8b6" />
 
+#### Samsung XSR1
+https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_xsr1.py
+
+> <img alt="image" src="https://github.com/user-attachments/assets/a3f58b94-017d-49ed-9990-daaaf11dc197" />
+
 #### Samsung XSR2
 https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_xsr2.py
 
@@ -109,11 +114,10 @@ https://github.com/irdkwia/c5a3-assemble
 #### M4 FTL
 https://github.com/ZiplineGun/k/blob/main/assemble_m4.py
 
-## No tool
 #### DATA FTL
+https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_d900i.py
+
 > <img alt="image" src="https://github.com/user-attachments/assets/04a3cd30-cce3-43a1-bcdb-4753a3768add" />
 
-#### Sony Ericsson Custom FS
-> <img alt="image" src="https://github.com/user-attachments/assets/b0b27493-8383-42d2-945b-5fef32d4f2fb" />
 
 And so on...
