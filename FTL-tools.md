@@ -1,10 +1,9 @@
 ## NAND
 #### Samsung SSR
-https://github.com/ktdumper/fs-tools/blob/main/ssr200/convert_ssr200.py
+https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_ssr200.py
 > <img alt="image" src="https://github.com/user-attachments/assets/5f9bce8b-7fc8-4108-9588-d33bea0fdc74" />
 
-#### Samsung SSR (old flavor)
-https://github.com/ktdumper/fs-tools/blob/main/ssr200_old_flavor/convert_old_ssr200.py
+##### old flavor
 > <img alt="image" src="https://github.com/user-attachments/assets/cc3dbab2-43bc-422e-9d22-99ef7f1bc743" />
 
 #### Samsun Early XSR 
