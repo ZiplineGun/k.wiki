@@ -58,8 +58,8 @@ https://github.com/usernameak/keitai_fs_tools/tree/master/toshiba
 #### Old Toshiba FTL
 https://github.com/ZiplineGun/k/blob/main/remap_SO505i.py
 
-#### F900i FTL (maybe M-Systems TrueFFS INFTL)
-https://github.com/ZiplineGun/k/blob/main/remap_F900i.py (Incomplete script)
+#### F900i FTL (M-Systems TrueFFS INFTL?)
+https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_f900i.py
 > <img alt="image" src="https://github.com/user-attachments/assets/cd071ceb-6e37-49bd-b73a-08aa8ffd02e0" />
 
 #### FlashFX 4.00 (NAND flavor)
