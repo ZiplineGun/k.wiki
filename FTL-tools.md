@@ -88,6 +88,9 @@ https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_vsh.py
 https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_soffs.py
 > <img alt="image" src="https://github.com/user-attachments/assets/e47db527-b271-4e0e-b839-974e2a72c7f3" />
 
+#### PCMCIA basic FTL
+https://github.com/leommxj/ftl_extractor
+
 #### 00F0F0 FTL
 https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_f0.py
 > <img alt="image" src="https://github.com/user-attachments/assets/d45df3ae-0eff-47be-9bf9-4721d6811fde" />
