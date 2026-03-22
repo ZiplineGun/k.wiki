@@ -95,7 +95,7 @@ https://github.com/leommxj/ftl_extractor
 https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_f0.py
 > <img alt="image" src="https://github.com/user-attachments/assets/d45df3ae-0eff-47be-9bf9-4721d6811fde" />
 
-#### SH900i FTL (Intel FDI?)
+#### SH900i FTL (Simplified version Intel FDI?)
 https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_sh900i.py
 https://github.com/erithion/old_junk/tree/master/Motorola/iDENFSParser
 > <img alt="image" src="https://github.com/user-attachments/assets/613e4c50-f4d4-4f39-9cfa-39c8198421fd" />
