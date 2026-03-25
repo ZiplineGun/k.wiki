@@ -1,126 +1,126 @@
 ## NAND
-#### Samsung SSR
-https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_ssr200.py
+### Samsung SSR (Simple Sector Remapper)
+- magic: SSR200
+- tool: https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_ssr200.py
 > <img alt="image" src="https://github.com/user-attachments/assets/5f9bce8b-7fc8-4108-9588-d33bea0fdc74" />
 
-##### old flavor
+- OOB
+> <img alt="image" src="https://github.com/user-attachments/assets/04eb41a6-af5a-4a98-a4d4-a280b1143c0f" />
+
+#### old flavor
 > <img alt="image" src="https://github.com/user-attachments/assets/cc3dbab2-43bc-422e-9d22-99ef7f1bc743" />
 
-#### Samsun Early XSR 
-https://github.com/usernameak/keitai_fs_tools/tree/master/xsr1
+### Samsung XSR (eXtended Sector Remapper)
+> <img alt="image" src="https://github.com/user-attachments/assets/c6d244d9-0f37-4e8f-8039-fff4d9aa0e2a" />
+
+
+#### Early XSR 
+- tool: https://github.com/usernameak/keitai_fs_tools/tree/master/xsr1
 > <img alt="image" src="https://github.com/user-attachments/assets/b5d2e5d0-c5ba-4341-9571-1632f47af8b6" />
 
-#### Samsung XSR1
-https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_xsr1.py
-
+#### XSR1
+- tool: https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_xsr1.py
 > <img alt="image" src="https://github.com/user-attachments/assets/a3f58b94-017d-49ed-9990-daaaf11dc197" />
 
-#### Samsung XSR2
-https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_xsr2.py
-
-https://github.com/ktdumper/fs-tools/tree/main/xsr2 (Emulator method)
+#### XSR2
+- tool: https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_xsr2.py
+- tool (emulator method): https://github.com/ktdumper/fs-tools/tree/main/xsr2
 > <img alt="image" src="https://github.com/user-attachments/assets/b7bf6ab4-a940-4692-a441-c2b564532c3c" />
 
-
-#### Samsung XSR3
-https://github.com/bkerler/xsr3_reconstruct
+#### XSR3
+- tool: https://github.com/bkerler/xsr3_reconstruct
 > <img alt="image" src="https://github.com/user-attachments/assets/1fa9bc10-58e4-446d-b0b4-889b86e84ec3" />
 
-#### Samsung FSR  (version 1.1.1)
-https://github.com/ktdumper/fs-tools/tree/main/fsr_f (Emulator method)
+### Samsung FSR (Flex Sector Remapper)
+#### Version 1.1.1
+- tool: https://github.com/ktdumper/fs-tools/tree/main/fsr_f (Emulator method)
 > <img alt="image" src="https://github.com/user-attachments/assets/e1fb4fdf-e018-4055-9c67-fcc54e38d0a3" />
 
-
-#### Samsung FSR  (version 1.2.1)
-https://github.com/ktdumper/fs-tools/tree/main/fsr_ll (Emulator method)
+#### Version 1.2.1
+- tool: https://github.com/ktdumper/fs-tools/tree/main/fsr_ll (Emulator method)
 > <img alt="image" src="https://github.com/user-attachments/assets/d15745a1-e637-4edc-b97f-79698f1660ee" />
 
 
-#### SH/D704i FTL
-https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_sh704i_d904i.py
+### SH/D704i FTL
+- tool: https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_sh704i_d904i.py
 > <img alt="image" src="https://github.com/user-attachments/assets/cc4b0025-181f-4456-a1c8-54387d437ffa" />
 
 
-#### Fugue FAT FTL (NAND flavor)
-https://github.com/irdkwia/fugue-tools
+### Fugue FAT FTL (NAND flavor)
+- tool: https://github.com/irdkwia/fugue-tools
 > <img alt="image" src="https://github.com/user-attachments/assets/b652d00b-2fec-42f2-9117-1b339bd55b1e" />
 
 
-#### B4B4 FTL (NAND Flavor) (Intel MMM / Sand Creek)
-https://github.com/irdkwia/b4-ftl-extract/
+### B4B4 FTL (NAND Flavor) (Intel MMM / Sand Creek)
+- tool: https://github.com/irdkwia/b4-ftl-extract/
 > <img alt="image" src="https://github.com/user-attachments/assets/de03c330-cfab-4a4f-bff9-13e96450c22b" />
 
+### Toshiba FTL
+- tool: https://github.com/usernameak/keitai_fs_tools/tree/master/toshiba
 
-#### Toshiba FTL
-https://github.com/usernameak/keitai_fs_tools/tree/master/toshiba
+### Old Toshiba FTL
+- tool: https://github.com/ZiplineGun/k/blob/main/remap_SO505i.py
 
-#### Old Toshiba FTL
-https://github.com/ZiplineGun/k/blob/main/remap_SO505i.py
-
-#### F900i FTL (M-Systems TrueFFS INFTL?)
-https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_f900i.py
+### F900i FTL (M-Systems TrueFFS INFTL?)
+- tool: https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_f900i.py
 > <img alt="image" src="https://github.com/user-attachments/assets/cd071ceb-6e37-49bd-b73a-08aa8ffd02e0" />
 
-#### FlashFX 4.00 (NAND flavor)
+### FlashFX 4.00 (NAND flavor)
 > <img alt="image" src="https://github.com/user-attachments/assets/d3485de5-c40c-48e8-bfd9-f2bfba7a31d1" />
 
-
-#### Qualcomm Partition
-https://github.com/Crawlerop/dumpefs2/blob/main/partsplitter.py
+### Qualcomm Partition
+- tool: https://github.com/Crawlerop/dumpefs2/blob/main/partsplitter.py
 > <img alt="image" src="https://github.com/user-attachments/assets/f9ab2cb6-e1b0-4ca0-8380-f2b70d15437f" />
 
-#### Qualcomm EFS2
-https://github.com/Crawlerop/dumpefs2
+### Qualcomm EFS2
+- tool: https://github.com/Crawlerop/dumpefs2
 > <img alt="image" src="https://github.com/user-attachments/assets/f80cb3b6-ac8f-411e-b89c-8120b1feacda" />
 
-#### YAFFS2
-https://github.com/irdkwia/yaffs-tools
+### YAFFS2
+- tool: https://github.com/irdkwia/yaffs-tools
 
 ## NOR
-#### V501T FTL
-https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_v501t.py
+### V501T FTL
+- tool: https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_v501t.py
 > <img alt="image" src="https://github.com/user-attachments/assets/55a5efa8-a8f7-4b86-b8e6-29fbe6619d20" />
 
-#### V601SH SuperAND FTL
-https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_vsh.py
+### V601SH SuperAND FTL
+- tool: https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_vsh.py
 
-#### Fujitsu SoFFS
-https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_soffs.py
+### Fujitsu SoFFS
+- tool: https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_soffs.py
 > <img alt="image" src="https://github.com/user-attachments/assets/e47db527-b271-4e0e-b839-974e2a72c7f3" />
 
-#### PCMCIA basic FTL
-https://github.com/leommxj/ftl_extractor
+### PCMCIA basic FTL
+- tool: https://github.com/leommxj/ftl_extractor
 
-#### 00F0F0 FTL
-https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_f0.py
+### 00F0F0 FTL
+- tool: https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_f0.py
 > <img alt="image" src="https://github.com/user-attachments/assets/d45df3ae-0eff-47be-9bf9-4721d6811fde" />
 
-#### SH900i FTL (Simplified version Intel FDI?)
-https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_sh900i.py
-https://github.com/erithion/old_junk/tree/master/Motorola/iDENFSParser
+### SH900i FTL (Simplified version Intel FDI?)
+- tool: https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_sh900i.py
+- tool: https://github.com/erithion/old_junk/tree/master/Motorola/iDENFSParser
 > <img alt="image" src="https://github.com/user-attachments/assets/613e4c50-f4d4-4f39-9cfa-39c8198421fd" />
 
-#### SH902i FS
-https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_sh902i.py
+### SH902i FS
+- tool: https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_sh902i.py
 
-#### D505i FTL
-https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_d505i.py
+### D505i FTL
+- tool: https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_d505i.py
 
-#### FlashFX 3.00 (NOR Flavor)
-https://github.com/irdkwia/flash-ftl
+### FlashFX 3.00 (NOR Flavor)
+- tool: https://github.com/irdkwia/flash-ftl
 > <img alt="image" src="https://github.com/user-attachments/assets/762bb92f-ad46-457f-a5be-bfb5ed73066b" />
 
-#### C5A3 FTL
-https://github.com/irdkwia/c5a3-assemble
+### C5A3 FTL
+- tool: https://github.com/irdkwia/c5a3-assemble
 > <img alt="image" src="https://github.com/user-attachments/assets/7abb8ac8-4d7d-443a-a874-69d390473924" />
 
-#### M4 FTL
-https://github.com/ZiplineGun/k/blob/main/assemble_m4.py
+### M4 FTL
+- tool: https://github.com/ZiplineGun/k/blob/main/assemble_m4.py
 
-#### DATA FTL
-https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_d900i.py
+### DATA FTL
+- tool: https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_d900i.py
 
 > <img alt="image" src="https://github.com/user-attachments/assets/04a3cd30-cce3-43a1-bcdb-4753a3768add" />
-
-
-And so on...
