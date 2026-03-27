@@ -17,6 +17,42 @@ This page introduces reconstruction tools and the magic signatures contained in 
 > <img alt="image" src="https://github.com/user-attachments/assets/cc3dbab2-43bc-422e-9d22-99ef7f1bc743" />
 
 ### Samsung XSR (eXtended Sector Remapper)
+#### Partition Information Area (PIA)
+
+from _XSR v1.5.1 Pre-programming Guide_, page 17
+```c
+struct PartitionInformation {
+    char aSig[8];       // It is the signature of Partition Information. It contains ‘XSRPARTI’.
+    unsigned int nVer;  // It is the version of Partition Information. It contains 0x00011000.
+    unsigned int nNumOfPartEntry;  // It is the number of partition entry. The maximum number of nNumOfPartEntry is 31.
+    struct PartitionEntry stPEntry[31];  // It is the data structure for partition entry.
+};
+
+struct PartitionEntry {
+    unsigned int nID;      // It is Partition ID
+    unsigned int nAttr;    // It is the attribute of Partition
+    unsigned int n1stVbn;  // It is the first virtual block number of Partition
+    unsigned int nNumOfBlks;  // It is the number of blocks in Partitions
+};
+
+// Partition ID from 0x00000000 to 0x0FFFFFFF is reserved in XSR. And a user can define the own Partition ID from 0x10000000.
+enum PartitionID {
+    PARTITION_ID_NBL1 = 0x00000000,  // NAND boot loader stage 1
+    PARTITION_ID_NBL2 = 0x00000001,  // NAND boot loader stage 2
+    PARTITION_ID_NBL3 = 0x00000002,  // NAND boot loader stage 3
+    PARTITION_ID_COPIEDOS = 0x00000003,  // OS image copied from NAND/OneNAND device to RAM
+    PARTITION_ID_DEMANDONOS = 0x00000004,  // OS image loaded on demand
+    PARTITION_ID_FILESYSTEM = 0x00000008,  // file system
+    PARTITION_ID_FILESYSTEM1 = 0x00000009  // file system
+};
+
+enum PartitionAttributes {
+    FROZEN_RO = 0x00000022,  // It is Read-Only attribute basically. And this partition can be lock-tightened area by hardware (NAND/OneNAND device or NAND controller). Thus, this attribute can’t be changed in normal mode.
+    RO = 0x00000002,         // It is Read-Only attribute. This attribute can be changed by software (BML API).
+    RW = 0x00000001          // It is Read-Write attribute. This attribute can be changed by software (BML API).
+};
+```
+
 > <img alt="image" src="https://github.com/user-attachments/assets/c6d244d9-0f37-4e8f-8039-fff4d9aa0e2a" />
 
 #### Early XSR 
