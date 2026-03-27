@@ -18,8 +18,7 @@ This page introduces reconstruction tools and the magic signatures contained in 
 > <img alt="image" src="https://github.com/user-attachments/assets/cc3dbab2-43bc-422e-9d22-99ef7f1bc743" />
 
 ### Samsung XSR (eXtended Sector Remapper)
--  Partition Information Area (PIA):
-
+#### Common: Partition Information Area (PIA)
 from _XSR v1.5.1 Pre-programming Guide_, page 17
 ```c
 struct PartitionInformation {
