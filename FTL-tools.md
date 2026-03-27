@@ -6,7 +6,7 @@ This page introduces reconstruction tools and the magic signatures contained in 
 
 ## NAND
 ### Samsung SSR (Simple Sector Remapper)
-- magic: SSR200
+- magic: `SSR200`
 - tool: https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_ssr200.py
 - infomation: https://web.archive.org/web/20251107075509id_/https://koreascience.kr/article/CFKO200211921314925.pdf
 > <img alt="image" src="https://github.com/user-attachments/assets/5f9bce8b-7fc8-4108-9588-d33bea0fdc74" />
@@ -19,6 +19,10 @@ This page introduces reconstruction tools and the magic signatures contained in 
 
 ### Samsung XSR (eXtended Sector Remapper)
 #### Common: Partition Information Area (PIA)
+- magic: `XSRPARTI`
+
+<details>
+
 from _XSR v1.5.1 Pre-programming Guide_, page 17
 ```c
 struct PartitionInformation {
@@ -53,26 +57,28 @@ enum PartitionAttributes {
 };
 ```
 
+</details>
+
 > <img alt="image" src="https://github.com/user-attachments/assets/c6d244d9-0f37-4e8f-8039-fff4d9aa0e2a" />
 
 #### Early XSR 
-- magic: \x91\x5A\x49\x2C
+- magic: `\x91\x5A\x49\x2C`
 - tool: https://github.com/usernameak/keitai_fs_tools/tree/master/xsr1
 > <img alt="image" src="https://github.com/user-attachments/assets/b5d2e5d0-c5ba-4341-9571-1632f47af8b6" />
 
 #### XSR1
-- magic: XSR1
+- magic: `XSR1`
 - tool: https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_xsr1.py
 > <img alt="image" src="https://github.com/user-attachments/assets/a3f58b94-017d-49ed-9990-daaaf11dc197" />
 
 #### XSR2
-- magic: XSR2
+- magic: `XSR2`
 - tool: https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_xsr2.py
 - tool (emulator method): https://github.com/ktdumper/fs-tools/tree/main/xsr2
 > <img alt="image" src="https://github.com/user-attachments/assets/b7bf6ab4-a940-4692-a441-c2b564532c3c" />
 
 #### XSR3
-- magic: XSR3
+- magic: `XSR3`
 - tool: https://github.com/bkerler/xsr3_reconstruct
 > <img alt="image" src="https://github.com/user-attachments/assets/1fa9bc10-58e4-446d-b0b4-889b86e84ec3" />
 
