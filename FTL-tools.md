@@ -99,7 +99,26 @@ enum PartitionAttributes {
 
 ### Fugue FAT FTL (NAND flavor)
 - tool: https://github.com/irdkwia/fugue-tools
+- tool: https://gitlab.com/usernameak/fugue-dumper
 > <img alt="image" src="https://github.com/user-attachments/assets/b652d00b-2fec-42f2-9117-1b339bd55b1e" />
+
+<details>
+
+- BLOCKS_PER_TABLE = 166
+
+| Start Offset (hex) | Name             | Type                     | Description                         |
+|------------------|-----------------|-------------------------|-------------------------------------|
+| 0x0              | magic0          | uint8_t                 | Magic byte 0 (0x04)                 |
+| 0x1              | magic1          | uint8_t                 | Magic byte 1 (0x19)                 |
+| 0x2              | reserved1       | uint8_t[2]              | Unused / padding                    |
+| 0x4              | generation      | uint32_t                | Block generation number             |
+| 0x8              | blockIndex      | uint16_t                | Block index                          |
+| 0xA              | magic2          | uint8_t                 | Magic byte 2 (0x55)                 |
+| 0xB              | magic3          | uint8_t                 | Magic byte 3 (0xAA)                 |
+| 0xC              | reserved2       | uint8_t[2]              | Unused / padding                    |
+| 0xE              | remappedBlocks  | uint8_t[BLOCKS_PER_TABLE][3] | Remapped blocks (3 bytes per block) |
+
+</details>
 
 
 ### B4B4 FTL (NAND Flavor) (Intel MMM / Sand Creek)
