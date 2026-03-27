@@ -104,7 +104,8 @@ enum PartitionAttributes {
 
 <details>
 
-- BLOCKS_PER_TABLE = 166
+- BLOCKS_PER_TABLE: 166
+- metadata block size: 0x200 bytes
 
 | Start Offset (hex) | Name             | Type                     | Description                         |
 |------------------|-----------------|-------------------------|-------------------------------------|
