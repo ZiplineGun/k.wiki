@@ -8,6 +8,7 @@ This page introduces reconstruction tools and the magic signatures contained in 
 ### Samsung SSR (Simple Sector Remapper)
 - magic: SSR200
 - tool: https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_ssr200.py
+- infomation: https://web.archive.org/web/20251107075509id_/https://koreascience.kr/article/CFKO200211921314925.pdf
 > <img alt="image" src="https://github.com/user-attachments/assets/5f9bce8b-7fc8-4108-9588-d33bea0fdc74" />
 
 - OOB
@@ -17,7 +18,7 @@ This page introduces reconstruction tools and the magic signatures contained in 
 > <img alt="image" src="https://github.com/user-attachments/assets/cc3dbab2-43bc-422e-9d22-99ef7f1bc743" />
 
 ### Samsung XSR (eXtended Sector Remapper)
-#### Partition Information Area (PIA)
+-  Partition Information Area (PIA):
 
 from _XSR v1.5.1 Pre-programming Guide_, page 17
 ```c
