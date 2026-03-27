@@ -199,19 +199,20 @@ enum PartitionAttributes {
 #### Block Header
 Start Offset (hex) | Name | Type | Description
 -- | -- | -- | --
-0x00 | Magic | uint32_t | `DATA`
-0x04 | Empty | uint32_t[3] | 0x0000
-0x10 | Entry | uint64_t[16][n] | 
+0x00 | magic | uint32_t | `DATA` (0x41544144)
+0x04 | reserved | uint32_t[3] | Padding / Reserved (0x00)
+0x10 | entry | Entry[n] | Array of Entry structures
 
 
 #### Entry
 Start Offset (hex) | Name | Type | Description
 -- | -- | -- | --
-0x10 | BlockID | uint16_t | Block identifier. Entries with value 0xFFFF are ignored.
-0x12 | SubBlockID | uint16_t | Sub-block identifier within a block.
-0x14 | BlockSize | uint32_t | Total size of the reconstructed block.
-0x18 | BlockNumber | uint32_t | Sequence number used to select the latest version of a block/sub-block.
-0x1C | Unknown | bytes_t[4] | 
+0x00 | blockID | uint16_t | Block identifier. Entries with value 0xFFFF are ignored.
+0x02 | subBlockID | uint16_t | Sub-block identifier within a block.
+0x04 | blockSize | uint32_t | Total size of the reconstructed block.
+0x08 | blockNumber | uint32_t | Sequence number used to select the latest version of a block/sub-block.
+0x0C | unknown | uint16_t | 
+0x0E | unknown2 | uint16_t | 
 
 </details>
 
