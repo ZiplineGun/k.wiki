@@ -1,5 +1,5 @@
 A raw dump of flash memory used via **FTL** (_Flash Translation Layer_) cannot be interpreted as a normal file system as-is, because the data is not arranged in logical address order.  
-To recover it, the dump must be reconstructed by extracting information such as the logical-to-physical mapping, valid/invalid states, and generation numbers from the metadata stored by the FTL, and using that information for reconstruction.  
+To recover it, the dump must be reconstructed by extracting information such as the logical-to-physical mapping, valid/invalid states, and generation numbers from the metadata stored by the FTL.  
 (However, flash file systems that are specifically designed to operate directly on flash memory, such as YAFFS2 or JFFS2, are exceptions.)
 
 This page introduces reconstruction tools and the magic signatures contained in metadata blocks.
