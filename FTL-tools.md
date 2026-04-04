@@ -171,7 +171,7 @@ enum PartitionAttributes {
 
 ### SH900i FTL (Simplified version Intel FDI?)
 - tool: https://github.com/irdkwia/various-keitai-assemble/blob/main/assemble_sh900i.py
-- tool: https://github.com/erithion/old_junk/tree/master/Motorola/iDENFSParser
+- tool (Intel FDI): https://github.com/erithion/old_junk/tree/master/Motorola/iDENFSParser
 > <img alt="image" src="https://github.com/user-attachments/assets/613e4c50-f4d4-4f39-9cfa-39c8198421fd" />
 
 ### SH902i FS
