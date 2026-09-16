@@ -184,7 +184,7 @@ enum PartitionAttributes {
 - tool: https://github.com/irdkwia/flash-ftl
 > <img alt="image" src="https://github.com/user-attachments/assets/762bb92f-ad46-457f-a5be-bfb5ed73066b" />
 
-### C5A3 FTL
+### C5A3 FTL (Infineon's Flash File System)
 - tool: https://github.com/irdkwia/c5a3-assemble
 > <img alt="image" src="https://github.com/user-attachments/assets/7abb8ac8-4d7d-443a-a874-69d390473924" />
 
